@@ -4,6 +4,35 @@ Changes for cachyos-kvm-configuration
 Newest first. Versioning is MAJOR.MINOR.PATCH.
 
 
+7.0.0 (2026-12-06)
+------------------
+
+  - P0-P3: check host memory and each storage destination separately.
+    Use the existing libvirt daemon model and explicit qemu:///system.
+    Verify the ISO signature and checksum. Define a Q35/OVMF guest with
+    collision checks, virtio-scsi and a local SPICE console.
+  - P3-P6: give the online installer a per-domain passt NIC. Remove it
+    before taking the offline baseline. Retire the shared virbr0 hook,
+    blanket forwarding and DNS-based GitHub block from the new build.
+    Document migration for machines that applied the old instructions.
+  - P4-P5: verify the guest ESP, disk boot and guest-agent handshake.
+    Pin both 7.309.0 source checkouts by full commit ID, parse the Fish
+    files and preserve existing checkouts on retry. Stage the optional
+    cloud client before imaging and authenticate after the restore drill.
+  - P6: document an optional single-host proxy appliance with paired
+    loopback UDP links, private IPv4 addresses, explicit proxy ACLs
+    and a default-drop forwarding policy. Check successful tunnels,
+    explicit denials and direct IPv4/IPv6 access separately.
+  - P7-P9: default to manual start. Save the powered-off guest's disk,
+    persistent XML and writable UEFI variables. Validate all three and
+    restore to new paths and a fresh domain identity. Boot the restored
+    guest before accepting the baseline. Preserve damaged worktrees
+    and disks for diagnosis.
+  - README and guide: replace fixed-width diagrams with linked tables.
+    Add phase completion checks, host/guest command labels, upstream
+    references and verification limits.
+
+
 6.5.0 (2026-11-22)
 ------------------
 
