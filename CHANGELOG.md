@@ -1,6 +1,14 @@
 # Changelog
 
-Versions are listed newest first. Earlier entries describe the behavior and testing reported for those releases. Use the [configuration guide](cachyos-kvm-configuration.md) for current commands.
+Versions are listed newest first. Earlier entries describe the behavior and testing reported for those releases. See the [configuration guide](cachyos-kvm-configuration.pdf) for phase instructions and the [Fish companion](cachyos-kvm-configuration.fish) for executable steps.
+
+## 7.2.0 · 2026-12-07
+
+- Moved the 74 numbered Fish listings and the recovery function library from the 7.1.2 PDF into one companion script. The original step identifiers connect each guide entry to the corresponding commands. The four parameterized steps support the guide’s guest selection, installer resume and backup paths.
+- Added a step index and a command preview. Source one selected step in the current Fish shell to keep the variables and helper functions its later steps use.
+- Kept the three libvirt XML examples, the nftables ruleset and the Squid configuration in the guide. Updated the PDF navigation and README links for the revised edition.
+
+Fish 3.6.0 and 4.0.2 parsed the companion and every step preview. The index matched all 75 original Fish identifiers. Verification covered the default and selected-step entry points, invalid arguments, same-session state, recovery helper loading and the four parameterized steps. Installation, backup and restore on a physical host remain deployment checks.
 
 ## 7.1.0 · 2026-12-07
 
